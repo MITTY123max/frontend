@@ -2,11 +2,10 @@
   "extends": "./tsconfig.json",
   "compilerOptions": {
     "rootDir": ".",
-    "declaration": false
+    "noEmit": true
   },
   "include": [
-    "src",
-    "tests/components",
-    "embed/src"
+    "tests/**/*.ts",
+    "playwright.ci.config.ts"
   ]
 }
